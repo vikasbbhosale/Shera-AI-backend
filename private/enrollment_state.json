@@ -1,0 +1,10 @@
+{
+  "isEnrolled": true,
+  "subjectId": "shera-admin-primary",
+  "subjectName": "Shera Primary Admin",
+  "enrolledAt": "2026-09-22T11:21:30.971Z",
+  "audioDurationSec": 11.22,
+  "keyMode": "test (vx_test_*)",
+  "provider": "vxid",
+  "lastVerifiedAt": null
+}

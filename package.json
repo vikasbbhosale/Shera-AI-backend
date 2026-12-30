@@ -1,0 +1,37 @@
+{
+  "name": "shera-backend",
+  "version": "0.1.0",
+  "description": "SHERA AI — Backend API server",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "echo \"Tests will be configured in a future phase\" && exit 0"
+  },
+  "keywords": [
+    "shera",
+    "ai",
+    "assistant",
+    "backend"
+  ],
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "form-data": "^4.0.6",
+    "helmet": "^8.0.0",
+    "mongoose": "^8.24.4",
+    "morgan": "^1.10.0",
+    "multer": "^2.4.0",
+    "openai": "^7.18.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}
